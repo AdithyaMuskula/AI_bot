@@ -1,0 +1,3 @@
+Jarvis is an enterprise AI assistant built with LLaMA and Pinecone.
+It helps users find information quickly using RAG technology.
+The project was built by a team of developers.
